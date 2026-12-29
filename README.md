@@ -1,59 +1,69 @@
 # Tejaswa Shukla
 
-### Python Developer | AI & Data Analytics Projects
+### AI Engineering | Data Analytics | Web Development
 
-I build practical software projects using Python and web technologies, with a focus on data analysis, automation, and useful AI-powered tools.
+I build practical software projects across AI-assisted applications, data analysis and web development. My primary direction is **AI Engineering**, supported by hands-on work with Python, automation and application development.
 
-I enjoy turning ideas into working applications and improving them through hands-on development.
+I enjoy creating useful tools, exploring how AI can improve everyday workflows, and building clean, accessible web experiences.
 
 ---
 
 ## About
 
-- 🎓 BCA student specializing in Data Analytics — Amity University Online
-- 💻 Working with Python and front-end web technologies
-- 📊 Building data analysis tools and visual reports
-- 🤖 Developing AI-assisted applications and desktop automation
+- 🎓 **BCA — Data Analytics specialization**, Amity University Online
+- 🤖 **Primary focus:** AI engineering and AI-powered applications
+- 📊 **Academic specialization:** Data analytics
+- 🌐 **Also interested in:** Front-end and website development
+- 💻 **Project work:** Python applications, desktop utilities, data analysis and responsive websites
 - 📍 India
 
-## Tech Stack
+## Technical Areas
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-</p>
+**AI & Application Development**
+- Python
+- Gemini API integration
+- Desktop automation with PyAutoGUI
+- System utilities with psutil
+
+**Data Analytics**
+- Pandas
+- Matplotlib
+- CSV data exploration
+- Data summaries, filtering and reporting
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+- Responsive website development
 
 ## Featured Projects
 
-### [AI Data Analyst Pro](https://github.com/iamchetanshukla/AI-Data-Analyst)
-A Python-based CSV analysis tool with dataset summaries, column insights, filtering, sales analysis, charts, and PDF report generation.
+### 🤖 [Nova AI Assistant](https://github.com/iamchetanshukla/Nova-AI-Assistant)
+A Python desktop assistant combining command-based utilities, browser shortcuts, desktop actions and a Gemini-powered question-and-answer command.
 
-**Built with:** Python, Pandas, Matplotlib, ReportLab
+**Technologies:** Python · Gemini API · PyAutoGUI · psutil
 
-### [Nova AI Assistant](https://github.com/iamchetanshukla/Nova-AI-Assistant)
-A Python desktop assistant project with utility commands and desktop automation features.
+### 📊 [AI Data Analyst Pro](https://github.com/iamchetanshukla/AI-Data-Analyst)
+A command-line data analysis application for loading CSV files, exploring datasets, inspecting columns, filtering records, analysing sales, plotting charts and generating PDF summaries.
 
-**Built with:** Python, PyAutoGUI, Psutil
+**Technologies:** Python · Pandas · Matplotlib · ReportLab
 
-### [Tejaswa Portfolio](https://github.com/iamchetanshukla/Tejaswa-portfolio)
-My personal portfolio website showcasing my profile, skills, and projects.
+### 🌐 [DivyaPath Travels](https://github.com/iamchetanshukla/DivyaPathTravels)
+A responsive travel website with destination browsing, package enquiry flows and WhatsApp handoff for customer enquiries.
 
-**Built with:** HTML, CSS, JavaScript
+**Technologies:** HTML · CSS · JavaScript
 
-### [DivyaPath Travels](https://github.com/iamchetanshukla/DivyaPathTravels)
-A responsive travel website with destination browsing, package enquiry flows, and WhatsApp handoff.
+### 💼 [Personal Portfolio](https://github.com/iamchetanshukla/Tejaswa-portfolio)
+A personal website presenting my profile, technical areas and selected projects.
 
-**Built with:** HTML, CSS, JavaScript
+**Technologies:** HTML · CSS · JavaScript
 
 ## Connect
 
 - **GitHub:** [@iamchetanshukla](https://github.com/iamchetanshukla)
-- **Portfolio:** [Visit my website](https://iamchetanshukla.github.io/Tejaswa-portfolio/)
+- **Portfolio:** [tejaswa portfolio](https://iamchetanshukla.github.io/Tejaswa-portfolio/)
 
 ---
 
-*Thanks for visiting my GitHub profile.*
+*Thanks for visiting my profile.*
