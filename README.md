@@ -1,37 +1,59 @@
-# Hi 👋, I'm Chetan Shukla
+# Tejaswa Shukla
 
-## 🚀 About Me
-- 🎓 BCA (Data Analytics) Student
-- 🤖 Aspiring AI Engineer
-- 🐍 Currently Learning Python
-- 💻 Building AI & Python Projects
+### Python Developer | AI & Data Analytics Projects
 
-## 🛠️ Skills
-- Python
-- Git & GitHub
-- VS Code
-- SQL (Learning)
-- Linux (Learning)
+I build practical software projects using Python and web technologies, with a focus on data analysis, automation, and useful AI-powered tools.
 
-## 🎯 Goals
-- Become an AI Engineer
-- Build Real-World AI Projects
-- Contribute to Open Source
+I enjoy turning ideas into working applications and improving them through hands-on development.
 
-## 📫 Connect with Me
-- GitHub: https://github.com/iamchetanshukla
+---
 
-<!--
-**iamchetanshukla/iamchetanshukla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About
 
-Here are some ideas to get you started:
+- 🎓 BCA student specializing in Data Analytics — Amity University Online
+- 💻 Working with Python and front-end web technologies
+- 📊 Building data analysis tools and visual reports
+- 🤖 Developing AI-assisted applications and desktop automation
+- 📍 India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+</p>
+
+## Featured Projects
+
+### [AI Data Analyst Pro](https://github.com/iamchetanshukla/AI-Data-Analyst)
+A Python-based CSV analysis tool with dataset summaries, column insights, filtering, sales analysis, charts, and PDF report generation.
+
+**Built with:** Python, Pandas, Matplotlib, ReportLab
+
+### [Nova AI Assistant](https://github.com/iamchetanshukla/Nova-AI-Assistant)
+A Python desktop assistant project with utility commands and desktop automation features.
+
+**Built with:** Python, PyAutoGUI, Psutil
+
+### [Tejaswa Portfolio](https://github.com/iamchetanshukla/Tejaswa-portfolio)
+My personal portfolio website showcasing my profile, skills, and projects.
+
+**Built with:** HTML, CSS, JavaScript
+
+### [DivyaPath Travels](https://github.com/iamchetanshukla/DivyaPathTravels)
+A responsive travel website with destination browsing, package enquiry flows, and WhatsApp handoff.
+
+**Built with:** HTML, CSS, JavaScript
+
+## Connect
+
+- **GitHub:** [@iamchetanshukla](https://github.com/iamchetanshukla)
+- **Portfolio:** [Visit my website](https://iamchetanshukla.github.io/Tejaswa-portfolio/)
+
+---
+
+*Thanks for visiting my GitHub profile.*
